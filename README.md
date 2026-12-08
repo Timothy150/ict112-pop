@@ -1,2 +1,1 @@
-# ict112-pop
-Introduction to programming in Python
+Clinic_Management_System
